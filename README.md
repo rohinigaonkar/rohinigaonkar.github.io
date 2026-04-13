@@ -1,6 +1,6 @@
 ## What It Is
 
-A personal tech content portfolio — a single-page timeline that aggregates everything I've created and contributed to across platforms. Think of it as a living résumé of my work as a Senior Developer Advocate at AWS, but one that actually shows the work instead of just listing bullet points.
+A [personal tech content portfolio](https://rohinigaonkar.github.io/) — a single-page timeline that aggregates everything I've created and contributed to across platforms. Think of it as a living résumé of my work as a Senior Developer Advocate at AWS, but one that actually shows the work instead of just listing bullet points.
 
 The site pulls together:
 
