@@ -488,140 +488,6 @@ const CONTENT = [
   // Add more social posts here — just share the URL + content and I'll format them.
   // Instagram (@techwithrohini), LinkedIn, X/Twitter all work.
 
-  // === Personal GitHub Projects (github.com/rohinigaonkar) ===
-  {
-    platform: "github",
-    type: "repo",
-    title: "baby-care-agent",
-    description: "A RAG-powered AI assistant that helps parents with baby care advice, combining document knowledge with real-time web info. Built with Streamlit, Google Gemini, and FAISS.",
-    url: "https://github.com/rohinigaonkar/baby-care-agent",
-    date: "2025-05-02",
-    tags: ["RAG", "Google Gemini", "FAISS", "Streamlit", "AI"],
-    meta: { stars: 2, forks: 1, language: "Python" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "mcp-math-macos",
-    description: "MCP server for Math and macOS operations — exploring Model Context Protocol integrations.",
-    url: "https://github.com/rohinigaonkar/mcp-math-macos",
-    date: "2025-04-04",
-    tags: ["MCP", "Model Context Protocol", "macOS", "Python"],
-    meta: { stars: 4, forks: 1, language: "Python" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "gen-ai-news-plugin",
-    description: "Chrome extension plugin for weekly Generative AI news aggregation.",
-    url: "https://github.com/rohinigaonkar/gen-ai-news-plugin",
-    date: "2025-03-11",
-    tags: ["Chrome Extension", "Generative AI", "JavaScript"],
-    meta: { stars: 0, forks: 0, language: "JavaScript" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "online-shopping-tax-compute",
-    description: "Compute tax for Canadian online shopping — a handy utility tool.",
-    url: "https://github.com/rohinigaonkar/online-shopping-tax-compute",
-    date: "2025-03-23",
-    tags: ["Tax", "Canada", "JavaScript", "Utility"],
-    meta: { stars: 0, forks: 0, language: "JavaScript" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "chain-of-thought-example1",
-    description: "Example implementation of chain-of-thought prompting patterns.",
-    url: "https://github.com/rohinigaonkar/chain-of-thought-example1",
-    date: "2025-04-09",
-    tags: ["Chain of Thought", "AI", "Prompting", "Python"],
-    meta: { stars: 0, forks: 0, language: "Python" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "mcp-gmail-math",
-    description: "MCP server for Math and Gmail operations — exploring MCP integrations with email.",
-    url: "https://github.com/rohinigaonkar/mcp-gmail-math",
-    date: "2025-04-04",
-    tags: ["MCP", "Gmail", "Python"],
-    meta: { stars: 0, forks: 0, language: "Python" }
-  },
-
-  // === Contributions to AWS Open Source (via github.com/gaonkarr) ===
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/content — Build on AWS Livestream Show Notes",
-    description: "Contributed show notes for Build on Weekly S3 Episodes and livestream updates for 2024 to the official Build on AWS content repository.",
-    url: "https://github.com/build-on-aws/content/pull/1014",
-    date: "2024-01-29",
-    tags: ["Build on AWS", "Livestream", "Community"],
-    meta: { stars: 0, forks: 0, language: "Markdown" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/content — Sustainable Software Development Life Cycle (S-SDLC)",
-    description: "Contributed updates to the Sustainable Software Development Life Cycle post on the Build on AWS community site.",
-    url: "https://github.com/build-on-aws/content/pull/973",
-    date: "2023-12-11",
-    tags: ["Sustainability", "SDLC", "Build on AWS"],
-    meta: { stars: 0, forks: 0, language: "Markdown" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/content — Cloud Account Fundamentals",
-    description: "Published a new post on cloud account fundamentals to the Build on AWS community content repository.",
-    url: "https://github.com/build-on-aws/content/pull/782",
-    date: "2023-09-26",
-    tags: ["AWS", "Cloud", "Fundamentals", "Build on AWS"],
-    meta: { stars: 0, forks: 0, language: "Markdown" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/content — Sustainable Data Management Practices Series",
-    description: "Published a new series on sustainable data management practices to the Build on AWS community site.",
-    url: "https://github.com/build-on-aws/content/pull/778",
-    date: "2023-09-25",
-    tags: ["Sustainability", "Data Management", "Build on AWS"],
-    meta: { stars: 0, forks: 0, language: "Markdown" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/content — Serverless Development with Application Composer & SAM",
-    description: "Published tutorial on using AWS Application Composer and SAM for visual serverless app development.",
-    url: "https://github.com/build-on-aws/content/pull/555",
-    date: "2023-07-17",
-    tags: ["Application Composer", "SAM", "Serverless", "Build on AWS"],
-    meta: { stars: 0, forks: 0, language: "Markdown" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/aws-elastic-beanstalk-cdk-pipelines",
-    description: "Source code for the 'Deploy Your Web Application with AWS Elastic Beanstalk and CDK Pipelines' tutorial on Build on AWS.",
-    url: "https://github.com/build-on-aws/aws-elastic-beanstalk-cdk-pipelines",
-    date: "2023-03-29",
-    tags: ["Elastic Beanstalk", "CDK", "Pipelines", "Build on AWS"],
-    meta: { stars: 2, forks: 1, language: "TypeScript" }
-  },
-  {
-    platform: "github",
-    type: "repo",
-    title: "build-on-aws/ci-cd-iac-aws-cloudformation",
-    description: "Source code for the 'Build a CI/CD Pipeline to Improve Your IaC with CloudFormation' tutorial using Amazon CodeCatalyst.",
-    url: "https://github.com/build-on-aws/ci-cd-iac-aws-cloudformation",
-    date: "2023-03-03",
-    tags: ["CloudFormation", "CodeCatalyst", "CI/CD", "Build on AWS"],
-    meta: { stars: 0, forks: 0, language: "YAML" }
-  },
-
   // === Blog Posts (from rohinigaonkar.com/blogs — NOT already listed) ===
   {
     platform: "community-aws",
@@ -705,5 +571,77 @@ const CONTENT = [
     url: "https://www.slideshare.net/rohinigaonkar",
     date: "2023-01-15",
     tags: ["re:Invent", "re:Cap", "AWS", "Announcements"]
+  },
+
+  // === GitHub Contributions (PRs to build-on-aws and other AWS repos) ===
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/content — Build on AWS Livestream Show Notes",
+    description: "Contributed show notes for Build on Weekly S3 Episodes 1 & 2, and livestream updates for 2024 to the official Build on AWS content repository.",
+    url: "https://github.com/build-on-aws/content/pull/1014",
+    date: "2024-01-29",
+    tags: ["Build on AWS", "Livestream", "Community"],
+    meta: { stars: 0, forks: 0, language: "Markdown" }
+  },
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/content — Sustainable Software Development Life Cycle (S-SDLC)",
+    description: "Contributed updates to the Sustainable Software Development Life Cycle post on the Build on AWS community site.",
+    url: "https://github.com/build-on-aws/content/pull/973",
+    date: "2023-12-11",
+    tags: ["Sustainability", "SDLC", "Build on AWS"],
+    meta: { stars: 0, forks: 0, language: "Markdown" }
+  },
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/content — Cloud Account Fundamentals",
+    description: "Published a new post on cloud account fundamentals to the Build on AWS community content repository.",
+    url: "https://github.com/build-on-aws/content/pull/782",
+    date: "2023-09-26",
+    tags: ["AWS", "Cloud", "Fundamentals", "Build on AWS"],
+    meta: { stars: 0, forks: 0, language: "Markdown" }
+  },
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/content — Sustainable Data Management Practices Series",
+    description: "Published a new series on sustainable data management practices to the Build on AWS community site.",
+    url: "https://github.com/build-on-aws/content/pull/778",
+    date: "2023-09-25",
+    tags: ["Sustainability", "Data Management", "Build on AWS"],
+    meta: { stars: 0, forks: 0, language: "Markdown" }
+  },
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/content — Drag-and-Drop Serverless Dev with Application Composer & SAM",
+    description: "Published tutorial on using AWS Application Composer and SAM for visual serverless app development.",
+    url: "https://github.com/build-on-aws/content/pull/555",
+    date: "2023-07-17",
+    tags: ["Application Composer", "SAM", "Serverless", "Build on AWS"],
+    meta: { stars: 0, forks: 0, language: "Markdown" }
+  },
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/aws-elastic-beanstalk-cdk-pipelines",
+    description: "Source code for the 'Deploy Your Web Application with AWS Elastic Beanstalk and CDK Pipelines' tutorial on Build on AWS.",
+    url: "https://github.com/build-on-aws/aws-elastic-beanstalk-cdk-pipelines",
+    date: "2023-03-29",
+    tags: ["Elastic Beanstalk", "CDK", "Pipelines", "Build on AWS"],
+    meta: { stars: 0, forks: 0, language: "TypeScript" }
+  },
+  {
+    platform: "github",
+    type: "repo",
+    title: "build-on-aws/ci-cd-iac-aws-cloudformation",
+    description: "Source code for the 'Build a CI/CD Pipeline to Improve Your IaC with CloudFormation' tutorial using Amazon CodeCatalyst.",
+    url: "https://github.com/build-on-aws/ci-cd-iac-aws-cloudformation",
+    date: "2023-03-03",
+    tags: ["CloudFormation", "CodeCatalyst", "CI/CD", "Build on AWS"],
+    meta: { stars: 0, forks: 0, language: "YAML" }
   },
 ];
